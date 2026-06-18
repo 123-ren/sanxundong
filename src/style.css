@@ -1,0 +1,70 @@
+/* Tailwind 指令 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    -webkit-tap-highlight-color: transparent;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-screen overflow-x-hidden;
+    /* 暖米灰底色 + 三色光晕 + 极淡噪点 */
+    background-color: #faf7f2;
+    background-image:
+      /* 光晕 1 - 柔紫 */
+      radial-gradient(ellipse 600px 400px at 15% 20%, rgba(150,116,240,0.07) 0%, transparent 70%),
+      /* 光晕 2 - 奶蓝 */
+      radial-gradient(ellipse 500px 500px at 85% 30%, rgba(100,153,240,0.06) 0%, transparent 65%),
+      /* 光晕 3 - 暖粉 */
+      radial-gradient(ellipse 400px 300px at 50% 85%, rgba(237,122,158,0.04) 0%, transparent 60%),
+      /* 噪点纹理（极淡） */
+      repeating-linear-gradient(0deg, transparent, transparent 1px, rgba(0,0,0,0.008) 1px, rgba(0,0,0,0.008) 2px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 2px 2px;
+    font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #44403c;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: none;
+  }
+
+  #app {
+    @apply mx-auto min-h-screen w-full;
+  }
+
+  /* 柔化滚动条 */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full;
+    background: rgba(150, 116, 240, 0.2);
+  }
+
+  ::selection {
+    @apply bg-primary-200/60 text-primary-900;
+  }
+
+  a { @apply text-primary-500 no-underline transition-colors duration-200; }
+  a:hover { @apply text-primary-600; }
+
+  button {
+    @apply cursor-pointer border-none bg-transparent;
+    font-family: inherit;
+  }
+
+  button, a, select, input, textarea {
+    touch-action: manipulation;
+  }
+}

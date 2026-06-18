@@ -1,0 +1,2494 @@
+{
+  "version": "2.0.0",
+  "description": "当代青年生存人格测试题库 — 80题，5维度各16题，顺序打乱",
+  "total": 80,
+  "instructions": "每道题有2-4个选项，请选择最符合你日常状态的那一个。无需深思，凭第一直觉作答。",
+  "questions": [
+    {
+      "id": "Q01",
+      "dimension": "EI",
+      "questionText": "周五晚上下班/下课后，你第一时间想做的事是？",
+      "options": [
+        {
+          "label": "喊朋友出去嗨，一周的班必须用局来洗",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q01A"
+        },
+        {
+          "label": "火速回家瘫着，世界安静了，终于做人了",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q01B"
+        },
+        {
+          "id": "Q01F",
+          "label": "出门溜达一圈，哪儿热闹往哪儿钻",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q01C",
+          "label": "把所有App通知全关了，进入飞行模式",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "SN",
+      "questionText": "看朋友圈有人发了一张很抽象的风景照，你第一反应是？",
+      "options": [
+        {
+          "label": "放大看细节：这是在哪儿拍的？什么天气？修的什么图？",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q02A"
+        },
+        {
+          "label": "开始联想：这色调好有故事感，像某部电影的海报",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q02B"
+        },
+        {
+          "id": "Q02E",
+          "label": "查三天资料再做决定，绝不打没准备的仗",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q02G",
+          "label": "抛硬币，在抛出去的瞬间你就知道自己想要什么了",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "TF",
+      "questionText": "室友/对象跟你吐槽TA领导，你的第一反应是？",
+      "options": [
+        {
+          "label": "帮TA分析：领导为什么这么做、下一步该怎么办",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q03A"
+        },
+        {
+          "label": "先共情：代入TA的委屈，跟着一起生气",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q03B"
+        },
+        {
+          "id": "Q03C",
+          "label": "把利弊写下来用Excel打分，选分高的",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q03F",
+          "label": "不管了，先选让我开心的那个",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "dimension": "JP",
+      "questionText": "下周要出去玩，你什么时候开始收拾行李？",
+      "options": [
+        {
+          "label": "提前两三天就列好清单收好，从容不迫",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q04A"
+        },
+        {
+          "label": "出发前一晚或者当天早上才急急忙忙塞几件",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q04B"
+        },
+        {
+          "id": "Q04G",
+          "label": "列个checklist，完成一项打个勾，爽",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q04E",
+          "label": "前一天再决定，反正计划赶不上变化",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "dimension": "CM",
+      "questionText": "看到一条特别感人的社会新闻，你的状态通常是？",
+      "options": [
+        {
+          "label": "鼻子一酸眼眶一热，半天缓不过来",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q05A"
+        },
+        {
+          "label": "觉得感人但很快就翻过去了，生活还要继续",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q05B"
+        },
+        {
+          "id": "Q05F",
+          "label": "打一场游戏跑五公里，把情绪代谢掉",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q05C",
+          "label": "毫无防备地共情了，眼泪已经到了眼眶",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "dimension": "EI",
+      "questionText": "团建/聚会中你通常在什么位置？",
+      "options": [
+        {
+          "label": "控场带节奏那个，冷场了就是我出手的时候",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q06A"
+        },
+        {
+          "label": "边缘观察者，只要没人CUE我就能一直吃",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q06B"
+        },
+        {
+          "id": "Q06E",
+          "label": "随机空降朋友家，surprise！",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q06G",
+          "label": "一个人去唱KTV，关着门吼到爽",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "dimension": "SN",
+      "questionText": "做饭/点菜时你更注重什么？",
+      "options": [
+        {
+          "label": "食材新鲜、步骤标准、味道稳定发挥",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q07A"
+        },
+        {
+          "label": "大胆尝试新搭配，好不好吃都是体验",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q07B"
+        },
+        {
+          "id": "Q07C",
+          "label": "先列个表格，优缺点一条条对比清楚再说",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q07F",
+          "label": "做梦梦到哪个选哪个，梦是潜意识的提示",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "dimension": "TF",
+      "questionText": "跟人吵架/争论时，你最容易因为什么而更生气？",
+      "options": [
+        {
+          "label": "对方不讲逻辑、不尊重事实、胡搅蛮缠",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q08A"
+        },
+        {
+          "label": "对方态度差、不照顾我的感受、冷暴力",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q08B"
+        },
+        {
+          "id": "Q08G",
+          "label": "逻辑推演到极致，看看最坏的结果能不能接受",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q08E",
+          "label": "闭上眼睛想象一下，哪个选项让你更安心",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "dimension": "JP",
+      "questionText": "你手机里的App归类方式是？",
+      "options": [
+        {
+          "label": "文件夹分门别类，桌面整洁，还有小组件",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q09A"
+        },
+        {
+          "label": "全部堆在桌面，用搜索找，懒得分类",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q09B"
+        },
+        {
+          "id": "Q09F",
+          "label": "提前一天把所有东西准备好，绝不当天慌",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q09C",
+          "label": "计划？不存在的，人生主打一个随机应变",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "dimension": "CM",
+      "questionText": "深夜躺床上准备睡觉时，你的大脑通常在？",
+      "options": [
+        {
+          "label": "复盘白天的事，反复咀嚼别人的一句话一个眼神",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q10A"
+        },
+        {
+          "label": "想明天的计划，或者直接放空准备入睡",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q10B"
+        },
+        {
+          "id": "Q10E",
+          "label": "理性拆解问题：这事一年后还重要吗？",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q10G",
+          "label": "把感受写成小作文发在小号上，然后设为自己可见",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "dimension": "EI",
+      "questionText": "走进一家全是陌生人的咖啡店/酒吧，你会？",
+      "options": [
+        {
+          "label": "自然地找个位置坐下，甚至跟邻座聊起来",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q11A"
+        },
+        {
+          "label": "有点紧张，快速扫视全场找个最角落的位置",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q11B"
+        },
+        {
+          "id": "Q11C",
+          "label": "拉个群，能语音就别打字，聊到手机没电",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q11F",
+          "label": "打开勿扰模式，假装手机没电",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "dimension": "SN",
+      "questionText": "拿到一份新工作的JD/新项目需求，你先看什么？",
+      "options": [
+        {
+          "label": "具体的职责条目、KPI要求、工作时间线",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q12A"
+        },
+        {
+          "label": "这工作有没有发展空间、能不能学到新东西",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q12B"
+        },
+        {
+          "id": "Q12G",
+          "label": "看说明书+看评测+看攻略，三件套走起",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q12E",
+          "label": "先干了再说，边干边想，大不了翻车",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "dimension": "TF",
+      "questionText": "朋友送你一件不太合你审美的礼物，你会？",
+      "options": [
+        {
+          "label": "委婉告诉TA下次不用送了，心意领了东西真用不上",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q13A"
+        },
+        {
+          "label": "表现出很喜欢的样子，不想让朋友失望",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q13B"
+        },
+        {
+          "id": "Q13F",
+          "label": "先定个标准，不符合标准的一票否决",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q13C",
+          "label": "跟着心走，感觉不对的事再合理也别选",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "dimension": "JP",
+      "questionText": "如果计划突然被打乱，你内心的OS是？",
+      "options": [
+        {
+          "label": "（烦躁）为什么？明明安排好了的！",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q14A"
+        },
+        {
+          "label": "（无所谓）计划就是用来变的，来都来了",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q14B"
+        },
+        {
+          "id": "Q14E",
+          "label": "设五个闹钟提醒自己，确保万无一失",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q14G",
+          "label": "让朋友帮我决定，我的脑子负责享受就行",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "dimension": "CM",
+      "questionText": "看电影/剧时看到虐心的情节，你通常会？",
+      "options": [
+        {
+          "label": "哭得稀里哗啦，看完好久都走不出来",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q15A"
+        },
+        {
+          "label": "内心毫无波澜甚至想吐槽编剧套路",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q15B"
+        },
+        {
+          "id": "Q15C",
+          "label": "深呼吸十次，告诉自己「没什么大不了的」",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q15F",
+          "label": "需要一个拥抱，但不好意思开口要",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "dimension": "EI",
+      "questionText": "遇到一个棘手问题时，你第一反应是？",
+      "options": [
+        {
+          "label": "找人聊一聊，说着说着思路就打开了",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q16A"
+        },
+        {
+          "label": "自己先闷头想办法，不到万不得已不求人",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q16B"
+        },
+        {
+          "id": "Q16G",
+          "label": "主动和陌生人搭话，万一聊出宝藏朋友呢",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q16E",
+          "label": "给自己点个香薰泡杯茶，放空到地老天荒",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "dimension": "SN",
+      "questionText": "学新东西时，你更喜欢哪种方式？",
+      "options": [
+        {
+          "label": "跟着教程一步一步来，打好基础再往前",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q17A"
+        },
+        {
+          "label": "先大致了解框架，直接上手试，边做边学",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q17B"
+        },
+        {
+          "id": "Q17F",
+          "label": "问问干过这事的人，真实体验比什么都重要",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q17C",
+          "label": "闭上眼睛随便选一个，宇宙会给我答案",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "dimension": "TF",
+      "questionText": "你在做重要决定时，更多的依据是？",
+      "options": [
+        {
+          "label": "数据、逻辑推演、性价比分析",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q18A"
+        },
+        {
+          "label": "直觉、内心的感受、以及会不会后悔",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q18B"
+        },
+        {
+          "id": "Q18E",
+          "label": "换位思考：如果是我朋友遇到这事我会怎么建议",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q18G",
+          "label": "问三个最信任的人，然后综合一下他们的意见",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "dimension": "JP",
+      "questionText": "看到「截止日期还有一周」的消息你的状态是？",
+      "options": [
+        {
+          "label": "已经开始做了，计划好每天做什么",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q19A"
+        },
+        {
+          "label": "时间还早，先摸会儿鱼，DDL才是第一生产力",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q19B"
+        },
+        {
+          "id": "Q19C",
+          "label": "做个甘特图，把任务拆解到每天每小时",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q19F",
+          "label": "看心情，天气好就出发，下雨就躺平",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "dimension": "CM",
+      "questionText": "朋友很长时间没回你消息，你会？",
+      "options": [
+        {
+          "label": "开始胡思乱想：是不是我说错话了？TA是不是讨厌我？",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q20A"
+        },
+        {
+          "label": "觉得TA肯定在忙，忙完了自然会回",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q20B"
+        },
+        {
+          "id": "Q20G",
+          "label": "告诉自己：我已经尽力了，剩下的交给时间",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q20E",
+          "label": "情绪反扑，半夜两点还在反复回想那句话",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "dimension": "EI",
+      "questionText": "长假期间你最舒服的状态是？",
+      "options": [
+        {
+          "label": "每天安排活动，见不同的人，出去浪",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q21A"
+        },
+        {
+          "label": "连续几天不出门，享受独处的奢侈",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q21B"
+        },
+        {
+          "id": "Q21F",
+          "label": "出门溜达一圈，哪儿热闹往哪儿钻",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q21C",
+          "label": "把所有App通知全关了，进入飞行模式",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "dimension": "SN",
+      "questionText": "跟朋友聊天时如果TA讲了一个很抽象的概念，你会？",
+      "options": [
+        {
+          "label": "让TA举个例子，不然我很难get到",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q22A"
+        },
+        {
+          "label": "顺着这个抽象概念继续扩展，聊聊更多的可能性",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q22B"
+        },
+        {
+          "id": "Q22E",
+          "label": "查三天资料再做决定，绝不打没准备的仗",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q22G",
+          "label": "抛硬币，在抛出去的瞬间你就知道自己想要什么了",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "dimension": "TF",
+      "questionText": "看到网上有人因为「三观不正」被网暴，你的看法是？",
+      "options": [
+        {
+          "label": "活该，不理智的言论就应该被批评",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q23A"
+        },
+        {
+          "label": "网暴不对，就算TA错了也不该被这样对待",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q23B"
+        },
+        {
+          "id": "Q23C",
+          "label": "把利弊写下来用Excel打分，选分高的",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q23F",
+          "label": "不管了，先选让我开心的那个",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "dimension": "JP",
+      "questionText": "你对待「待办事项清单」的态度是？",
+      "options": [
+        {
+          "label": "Todo List是我的命，做完划掉是最大的快乐",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q24A"
+        },
+        {
+          "label": "列过但从来没按计划完成过，随缘吧",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q24B"
+        },
+        {
+          "id": "Q24G",
+          "label": "列个checklist，完成一项打个勾，爽",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q24E",
+          "label": "前一天再决定，反正计划赶不上变化",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "dimension": "CM",
+      "questionText": "你在社交场合中能感受到「别人的情绪氛围」吗？",
+      "options": [
+        {
+          "label": "超敏感，谁不高兴了谁在尴尬我第一个察觉到",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q25A"
+        },
+        {
+          "label": "不太敏感，除非有人直接说出来我才知道",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q25B"
+        },
+        {
+          "id": "Q25F",
+          "label": "打一场游戏跑五公里，把情绪代谢掉",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q25C",
+          "label": "毫无防备地共情了，眼泪已经到了眼眶",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "dimension": "EI",
+      "questionText": "你发朋友圈的频率大概是？",
+      "options": [
+        {
+          "label": "经常发，记录生活，分享欲旺盛",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q26A"
+        },
+        {
+          "label": "几乎不发了，或者发了很快又秒删",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q26B"
+        },
+        {
+          "id": "Q26E",
+          "label": "随机空降朋友家，surprise！",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q26G",
+          "label": "一个人去唱KTV，关着门吼到爽",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "dimension": "SN",
+      "questionText": "你最容易被什么样的内容吸引？",
+      "options": [
+        {
+          "label": "干货教程、实用技巧、真实案例分享",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q27A"
+        },
+        {
+          "label": "脑洞大开的新观点、深度分析、文化评论",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q27B"
+        },
+        {
+          "id": "Q27C",
+          "label": "先列个表格，优缺点一条条对比清楚再说",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q27F",
+          "label": "做梦梦到哪个选哪个，梦是潜意识的提示",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "dimension": "TF",
+      "questionText": "在团队中你更希望自己的角色是？",
+      "options": [
+        {
+          "label": "定方向的、做决策的、推动执行的",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q28A"
+        },
+        {
+          "label": "协调关系的、调动氛围的、照顾大家情绪的",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q28B"
+        },
+        {
+          "id": "Q28G",
+          "label": "逻辑推演到极致，看看最坏的结果能不能接受",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q28E",
+          "label": "闭上眼睛想象一下，哪个选项让你更安心",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "dimension": "JP",
+      "questionText": "你的书桌/工位通常是什么画风？",
+      "options": [
+        {
+          "label": "井井有条，每样东西都有固定的位置",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q29A"
+        },
+        {
+          "label": "乱中有序（相信我，我真的找得到东西）",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q29B"
+        },
+        {
+          "id": "Q29F",
+          "label": "提前一天把所有东西准备好，绝不当天慌",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q29C",
+          "label": "计划？不存在的，人生主打一个随机应变",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "dimension": "CM",
+      "questionText": "被人误解又来不及解释的时候，你通常是？",
+      "options": [
+        {
+          "label": "很难受，反复想这件事，甚至睡不着觉",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q30A"
+        },
+        {
+          "label": "爱咋咋地，懂我的人不需要解释",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q30B"
+        },
+        {
+          "id": "Q30E",
+          "label": "理性拆解问题：这事一年后还重要吗？",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q30G",
+          "label": "把感受写成小作文发在小号上，然后设为自己可见",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "dimension": "EI",
+      "questionText": "你在多人聊天群里通常是？",
+      "options": [
+        {
+          "label": "活跃分子，什么话题都能接，还爱发表情包",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q31A"
+        },
+        {
+          "label": "潜水选手，偶尔冒泡，但每条消息都会看",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q31B"
+        },
+        {
+          "id": "Q31C",
+          "label": "拉个群，能语音就别打字，聊到手机没电",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q31F",
+          "label": "打开勿扰模式，假装手机没电",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "dimension": "SN",
+      "questionText": "你更愿意跟什么样的人深入交流？",
+      "options": [
+        {
+          "label": "务实靠谱、有真本事、能分享经验的人",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q32A"
+        },
+        {
+          "label": "有想象力、有独特见解、能聊抽象话题的人",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q32B"
+        },
+        {
+          "id": "Q32G",
+          "label": "看说明书+看评测+看攻略，三件套走起",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q32E",
+          "label": "先干了再说，边干边想，大不了翻车",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "dimension": "TF",
+      "questionText": "遇到有人在朋友圈发煽情/焦虑小作文，你第一反应是？",
+      "options": [
+        {
+          "label": "内心毫无波动甚至想划走，不太理解为什么要公开发这些",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q33A"
+        },
+        {
+          "label": "会认真看完然后评论安慰，或者说些暖心的话",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q33B"
+        },
+        {
+          "id": "Q33F",
+          "label": "先定个标准，不符合标准的一票否决",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q33C",
+          "label": "跟着心走，感觉不对的事再合理也别选",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "dimension": "JP",
+      "questionText": "你觉得「迟到」这件事在你生活中发生的频率是？",
+      "options": [
+        {
+          "label": "很少迟到，习惯提前10-15分钟到",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q34A"
+        },
+        {
+          "label": "经常踩点甚至偶尔迟到，时间管理能力堪忧",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q34B"
+        },
+        {
+          "id": "Q34E",
+          "label": "设五个闹钟提醒自己，确保万无一失",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q34G",
+          "label": "让朋友帮我决定，我的脑子负责享受就行",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "dimension": "CM",
+      "questionText": "看到同事/同学被领导批评了，你的内心感受是？",
+      "options": [
+        {
+          "label": "跟着紧张甚至共感到尴尬，替TA难受",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q35A"
+        },
+        {
+          "label": "没什么特别的感觉，职场日常而已",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q35B"
+        },
+        {
+          "id": "Q35C",
+          "label": "深呼吸十次，告诉自己「没什么大不了的」",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q35F",
+          "label": "需要一个拥抱，但不好意思开口要",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "dimension": "EI",
+      "questionText": "你理想的「社交频率」是怎样的？",
+      "options": [
+        {
+          "label": "最好每周都有不同的局，认识新朋友",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q36A"
+        },
+        {
+          "label": "一个月一两次就够，太多社交会让我枯竭",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q36B"
+        },
+        {
+          "id": "Q36G",
+          "label": "主动和陌生人搭话，万一聊出宝藏朋友呢",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q36E",
+          "label": "给自己点个香薰泡杯茶，放空到地老天荒",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "dimension": "SN",
+      "questionText": "对于「规则和流程」，你的态度是？",
+      "options": [
+        {
+          "label": "规则是保障效率的，应该遵守和优化",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q37A"
+        },
+        {
+          "label": "规则是用来打破的，太死板会限制创造力",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q37B"
+        },
+        {
+          "id": "Q37F",
+          "label": "问问干过这事的人，真实体验比什么都重要",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q37C",
+          "label": "闭上眼睛随便选一个，宇宙会给我答案",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "dimension": "TF",
+      "questionText": "你更怕遇到哪种类型的领导/老师？",
+      "options": [
+        {
+          "label": "没逻辑、决策拍脑袋、朝令夕改的那种",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q38A"
+        },
+        {
+          "label": "冷冰冰、不关心下属、只会下指令的那种",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q38B"
+        },
+        {
+          "id": "Q38E",
+          "label": "换位思考：如果是我朋友遇到这事我会怎么建议",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q38G",
+          "label": "问三个最信任的人，然后综合一下他们的意见",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q39",
+      "dimension": "JP",
+      "questionText": "你去旅游时做攻略的方式是？",
+      "options": [
+        {
+          "label": "详细攻略，精确到每小时去哪里吃什么",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q39A"
+        },
+        {
+          "label": "看个大概方向，到了再看心情决定去哪儿",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q39B"
+        },
+        {
+          "id": "Q39C",
+          "label": "做个甘特图，把任务拆解到每天每小时",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q39F",
+          "label": "看心情，天气好就出发，下雨就躺平",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q40",
+      "dimension": "CM",
+      "questionText": "你在做重大人生决定时，情绪对你的影响有多大？",
+      "options": [
+        {
+          "label": "很大，心情不好的时候做的决定后来常常后悔",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q40A"
+        },
+        {
+          "label": "不大，我会尽量排除情绪干扰做更理性的判断",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q40B"
+        },
+        {
+          "id": "Q40G",
+          "label": "告诉自己：我已经尽力了，剩下的交给时间",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q40E",
+          "label": "情绪反扑，半夜两点还在反复回想那句话",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q41",
+      "dimension": "EI",
+      "questionText": "你在电梯里遇到不太熟的同事会？",
+      "options": [
+        {
+          "label": "主动找个话题聊，不然空气安静好尴尬",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q41A"
+        },
+        {
+          "label": "低头看手机或者盯着楼层数字，祈祷别被搭话",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q41B"
+        },
+        {
+          "id": "Q41F",
+          "label": "出门溜达一圈，哪儿热闹往哪儿钻",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q41C",
+          "label": "把所有App通知全关了，进入飞行模式",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q42",
+      "dimension": "SN",
+      "questionText": "你看说明书/产品介绍的习惯是？",
+      "options": [
+        {
+          "label": "仔细阅读每一页，确保完全理解才上手",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q42A"
+        },
+        {
+          "label": "扫一眼大致功能，直接上手试，出问题了再回看",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q42B"
+        },
+        {
+          "id": "Q42E",
+          "label": "查三天资料再做决定，绝不打没准备的仗",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q42G",
+          "label": "抛硬币，在抛出去的瞬间你就知道自己想要什么了",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q43",
+      "dimension": "TF",
+      "questionText": "朋友找你借钱但又没说具体用途，你会？",
+      "options": [
+        {
+          "label": "问清楚原因和还款计划，再决定借不借",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q43A"
+        },
+        {
+          "label": "不好意思多问，能帮就帮了，相信TA",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q43B"
+        },
+        {
+          "id": "Q43C",
+          "label": "把利弊写下来用Excel打分，选分高的",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q43F",
+          "label": "不管了，先选让我开心的那个",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q44",
+      "dimension": "JP",
+      "questionText": "你的衣柜是什么风格？",
+      "options": [
+        {
+          "label": "分类挂好、色系排列、换季整理",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q44A"
+        },
+        {
+          "label": "衣服堆成一团，穿的时候从里面刨出来",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q44B"
+        },
+        {
+          "id": "Q44G",
+          "label": "列个checklist，完成一项打个勾，爽",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q44E",
+          "label": "前一天再决定，反正计划赶不上变化",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q45",
+      "dimension": "CM",
+      "questionText": "通常是什么会让你感到「心累」？",
+      "options": [
+        {
+          "label": "别人情绪不好时，我会被牵动然后也低落",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q45A"
+        },
+        {
+          "label": "事情太多做不完、计划被打断、效率低下",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q45B"
+        },
+        {
+          "id": "Q45F",
+          "label": "打一场游戏跑五公里，把情绪代谢掉",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q45C",
+          "label": "毫无防备地共情了，眼泪已经到了眼眶",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q46",
+      "dimension": "EI",
+      "questionText": "你更喜欢以下哪种合作方式？",
+      "options": [
+        {
+          "label": "大家一起头脑风暴、实时讨论、边聊边出方案",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q46A"
+        },
+        {
+          "label": "各自领任务独立完成，然后汇总，减少会议时间",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q46B"
+        },
+        {
+          "id": "Q46E",
+          "label": "随机空降朋友家，surprise！",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q46G",
+          "label": "一个人去唱KTV，关着门吼到爽",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q47",
+      "dimension": "SN",
+      "questionText": "你会怎么描述一件最近发生的你印象深刻的事？",
+      "options": [
+        {
+          "label": "按时间顺序详细叙述：什么人、什么事、什么感受",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q47A"
+        },
+        {
+          "label": "抓住最打动我的那个瞬间或感觉，其他细节不重要",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q47B"
+        },
+        {
+          "id": "Q47C",
+          "label": "先列个表格，优缺点一条条对比清楚再说",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q47F",
+          "label": "做梦梦到哪个选哪个，梦是潜意识的提示",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q48",
+      "dimension": "TF",
+      "questionText": "碰到有人插队，你的反应通常会是？",
+      "options": [
+        {
+          "label": "直接出声制止：不好意思，请排队",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q48A"
+        },
+        {
+          "label": "心里不爽但算了，不想跟人起冲突",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q48B"
+        },
+        {
+          "id": "Q48G",
+          "label": "逻辑推演到极致，看看最坏的结果能不能接受",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q48E",
+          "label": "闭上眼睛想象一下，哪个选项让你更安心",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q49",
+      "dimension": "JP",
+      "questionText": "你的闹钟设置习惯是？",
+      "options": [
+        {
+          "label": "一个固定时间的闹钟，响了就起",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q49A"
+        },
+        {
+          "label": "每隔5分钟设一个，闹钟响了按掉继续睡循环3次",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q49B"
+        },
+        {
+          "id": "Q49F",
+          "label": "提前一天把所有东西准备好，绝不当天慌",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q49C",
+          "label": "计划？不存在的，人生主打一个随机应变",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q50",
+      "dimension": "CM",
+      "questionText": "你觉得自己是一个「容易想太多」的人吗？",
+      "options": [
+        {
+          "label": "是的，一句话我能脑补出一部连续剧",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q50A"
+        },
+        {
+          "label": "不是，我比较心大，一般不会过度解读",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q50B"
+        },
+        {
+          "id": "Q50E",
+          "label": "理性拆解问题：这事一年后还重要吗？",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q50G",
+          "label": "把感受写成小作文发在小号上，然后设为自己可见",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q51",
+      "dimension": "EI",
+      "questionText": "你对「社交软件上跟陌生人聊天」的态度是？",
+      "options": [
+        {
+          "label": "挺有意思的，可以认识不同圈子的人",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q51A"
+        },
+        {
+          "label": "很抗拒，不知道聊什么，感觉尴尬",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q51B"
+        },
+        {
+          "id": "Q51C",
+          "label": "拉个群，能语音就别打字，聊到手机没电",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q51F",
+          "label": "打开勿扰模式，假装手机没电",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q52",
+      "dimension": "SN",
+      "questionText": "你更喜欢的电影类型是？",
+      "options": [
+        {
+          "label": "根据真实故事改编的、现实题材、纪录片",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q52A"
+        },
+        {
+          "label": "科幻奇幻、烧脑悬疑、有宏大世界观的",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q52B"
+        },
+        {
+          "id": "Q52G",
+          "label": "看说明书+看评测+看攻略，三件套走起",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q52E",
+          "label": "先干了再说，边干边想，大不了翻车",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q53",
+      "dimension": "TF",
+      "questionText": "看到一篇网文观点跟你的完全相反，你会？",
+      "options": [
+        {
+          "label": "看完然后评论区跟人理性辩论，摆事实讲道理",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q53A"
+        },
+        {
+          "label": "划走不看，不想因为不同观点影响心情",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q53B"
+        },
+        {
+          "id": "Q53F",
+          "label": "先定个标准，不符合标准的一票否决",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q53C",
+          "label": "跟着心走，感觉不对的事再合理也别选",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q54",
+      "dimension": "JP",
+      "questionText": "你更习惯以下哪种工作/学习节奏？",
+      "options": [
+        {
+          "label": "每天固定时间做固定的事，形成规律",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q54A"
+        },
+        {
+          "label": "看状态和心情，状态好猛学，状态差摆烂",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q54B"
+        },
+        {
+          "id": "Q54E",
+          "label": "设五个闹钟提醒自己，确保万无一失",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q54G",
+          "label": "让朋友帮我决定，我的脑子负责享受就行",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q55",
+      "dimension": "CM",
+      "questionText": "你觉得「眼泪」对你来说是？",
+      "options": [
+        {
+          "label": "很常见的情绪释放方式，感动了委屈了都会哭",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q55A"
+        },
+        {
+          "label": "很少哭，除非真的绷不住了",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q55B"
+        },
+        {
+          "id": "Q55C",
+          "label": "深呼吸十次，告诉自己「没什么大不了的」",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q55F",
+          "label": "需要一个拥抱，但不好意思开口要",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q56",
+      "dimension": "EI",
+      "questionText": "当你在一个陌生场合做自我介绍时，你更倾向于？",
+      "options": [
+        {
+          "label": "多说一些自己的趣事，让气氛活跃起来",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q56A"
+        },
+        {
+          "label": "简单说个名字和基本背景，尽快结束",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q56B"
+        },
+        {
+          "id": "Q56G",
+          "label": "主动和陌生人搭话，万一聊出宝藏朋友呢",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q56E",
+          "label": "给自己点个香薰泡杯茶，放空到地老天荒",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q57",
+      "dimension": "SN",
+      "questionText": "你更倾向于用什么方式记录生活？",
+      "options": [
+        {
+          "label": "拍照、拍视频、记录具体的事件和场景",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q57A"
+        },
+        {
+          "label": "写感想、写随笔、记录当下的情绪和思考",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q57B"
+        },
+        {
+          "id": "Q57F",
+          "label": "问问干过这事的人，真实体验比什么都重要",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q57C",
+          "label": "闭上眼睛随便选一个，宇宙会给我答案",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q58",
+      "dimension": "TF",
+      "questionText": "你的朋友/同事形容你最多的词是？",
+      "options": [
+        {
+          "label": "理性、靠谱、冷静、客观",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q58A"
+        },
+        {
+          "label": "温柔、体贴、善解人意、暖",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q58B"
+        },
+        {
+          "id": "Q58E",
+          "label": "换位思考：如果是我朋友遇到这事我会怎么建议",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q58G",
+          "label": "问三个最信任的人，然后综合一下他们的意见",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q59",
+      "dimension": "JP",
+      "questionText": "如果周末没有任何安排，你的感受是？",
+      "options": [
+        {
+          "label": "有点焦虑，觉得时间被浪费了，想找点事做",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q59A"
+        },
+        {
+          "label": "太爽了！终于可以随心所欲想干嘛干嘛",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q59B"
+        },
+        {
+          "id": "Q59C",
+          "label": "做个甘特图，把任务拆解到每天每小时",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q59F",
+          "label": "看心情，天气好就出发，下雨就躺平",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q60",
+      "dimension": "CM",
+      "questionText": "你如何处理对他人的「不满情绪」？",
+      "options": [
+        {
+          "label": "会选择说出来沟通，但说完需要时间消化情绪",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q60A"
+        },
+        {
+          "label": "当场说清楚解决掉，解决完就翻篇不记仇",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q60B"
+        },
+        {
+          "id": "Q60G",
+          "label": "告诉自己：我已经尽力了，剩下的交给时间",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q60E",
+          "label": "情绪反扑，半夜两点还在反复回想那句话",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q61",
+      "dimension": "EI",
+      "questionText": "你对「电话沟通」的态度是？",
+      "options": [
+        {
+          "label": "电话比文字高效，有事直接打过去",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q61A"
+        },
+        {
+          "label": "看到来电显示先紧张，希望对方发微信",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q61B"
+        },
+        {
+          "id": "Q61F",
+          "label": "出门溜达一圈，哪儿热闹往哪儿钻",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q61C",
+          "label": "把所有App通知全关了，进入飞行模式",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q62",
+      "dimension": "SN",
+      "questionText": "你在追剧/看书时更注重什么？",
+      "options": [
+        {
+          "label": "剧情逻辑通不通、有没有bug、演员演技",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q62A"
+        },
+        {
+          "label": "整体氛围和意境、有没有触动我的点",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q62B"
+        },
+        {
+          "id": "Q62E",
+          "label": "查三天资料再做决定，绝不打没准备的仗",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q62G",
+          "label": "抛硬币，在抛出去的瞬间你就知道自己想要什么了",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q63",
+      "dimension": "TF",
+      "questionText": "帮朋友做选择时，你往往充当什么角色？",
+      "options": [
+        {
+          "label": "人间清醒分析机，帮TA看到利弊和后果",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q63A"
+        },
+        {
+          "label": "情感支持后盾，不管TA选什么我都站TA",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q63B"
+        },
+        {
+          "id": "Q63C",
+          "label": "把利弊写下来用Excel打分，选分高的",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q63F",
+          "label": "不管了，先选让我开心的那个",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q64",
+      "dimension": "JP",
+      "questionText": "你对待「钱」的管理方式是？",
+      "options": [
+        {
+          "label": "有预算有计划，每个月固定存钱",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q64A"
+        },
+        {
+          "label": "看心情花，月底再看还剩多少",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q64B"
+        },
+        {
+          "id": "Q64G",
+          "label": "列个checklist，完成一项打个勾，爽",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q64E",
+          "label": "前一天再决定，反正计划赶不上变化",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q65",
+      "dimension": "CM",
+      "questionText": "当周围气氛很紧张时，你的身体反应是？",
+      "options": [
+        {
+          "label": "会不自觉地紧张、心跳加快、想逃离",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q65A"
+        },
+        {
+          "label": "比较淡定，甚至能做那个缓和气氛的人",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q65B"
+        },
+        {
+          "id": "Q65F",
+          "label": "打一场游戏跑五公里，把情绪代谢掉",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q65C",
+          "label": "毫无防备地共情了，眼泪已经到了眼眶",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q66",
+      "dimension": "EI",
+      "questionText": "参加完一场大型社交活动后你是什么感觉？",
+      "options": [
+        {
+          "label": "好嗨啊！充满了电，回去还能继续聊",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q66A"
+        },
+        {
+          "label": "好累啊……电量耗尽，需要独处来恢复",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q66B"
+        },
+        {
+          "id": "Q66E",
+          "label": "随机空降朋友家，surprise！",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q66G",
+          "label": "一个人去唱KTV，关着门吼到爽",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q67",
+      "dimension": "SN",
+      "questionText": "你对「星座/Taro/玄学」的态度是？",
+      "options": [
+        {
+          "label": "不太信，更相信科学和事实依据",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q67A"
+        },
+        {
+          "label": "觉得挺有意思的，作为一种参考和娱乐",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q67B"
+        },
+        {
+          "id": "Q67C",
+          "label": "先列个表格，优缺点一条条对比清楚再说",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q67F",
+          "label": "做梦梦到哪个选哪个，梦是潜意识的提示",
+          "scoreSide": "N",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q67H",
+          "label": "真的吗？那我要修炼一下，看看能不能觉醒超能力",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q68",
+      "dimension": "TF",
+      "questionText": "你在网购退货时的心理活动是？",
+      "options": [
+        {
+          "label": "不满意就直接退，干脆利落不纠结",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q68A"
+        },
+        {
+          "label": "嫌退货麻烦，算了将就留着吧",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q68B"
+        },
+        {
+          "id": "Q68G",
+          "label": "逻辑推演到极致，看看最坏的结果能不能接受",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q68E",
+          "label": "闭上眼睛想象一下，哪个选项让你更安心",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q69",
+      "dimension": "JP",
+      "questionText": "你更接受以下哪种生活方式？",
+      "options": [
+        {
+          "label": "有规律有计划，可预期可掌控的稳定节奏",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q69A"
+        },
+        {
+          "label": "自由灵活，每天不一样，充满惊喜和未知",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q69B"
+        },
+        {
+          "id": "Q69F",
+          "label": "提前一天把所有东西准备好，绝不当天慌",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q69C",
+          "label": "计划？不存在的，人生主打一个随机应变",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q70",
+      "dimension": "CM",
+      "questionText": "你看到别人被欺负/不公平对待时，你的感受是？",
+      "options": [
+        {
+          "label": "感同身受地愤怒和难过，久久不能平息",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q70A"
+        },
+        {
+          "label": "觉得不公但不会过度代入，会想能做什么改变",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q70B"
+        },
+        {
+          "id": "Q70E",
+          "label": "理性拆解问题：这事一年后还重要吗？",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q70G",
+          "label": "把感受写成小作文发在小号上，然后设为自己可见",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q71",
+      "dimension": "EI",
+      "questionText": "开会/上课时，你通常是？",
+      "options": [
+        {
+          "label": "积极发言、随时提问、抛观点",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q71A"
+        },
+        {
+          "label": "先听别人说，心里有答案但不一定会说出来",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q71B"
+        },
+        {
+          "id": "Q71C",
+          "label": "拉个群，能语音就别打字，聊到手机没电",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q71F",
+          "label": "打开勿扰模式，假装手机没电",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q72",
+      "dimension": "SN",
+      "questionText": "你理解的「聪明人」更多是指？",
+      "options": [
+        {
+          "label": "见多识广、经验丰富、解决实际问题能力强",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q72A"
+        },
+        {
+          "label": "思维敏捷、有洞见、能举一反三推陈出新",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q72B"
+        },
+        {
+          "id": "Q72G",
+          "label": "看说明书+看评测+看攻略，三件套走起",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q72E",
+          "label": "先干了再说，边干边想，大不了翻车",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q73",
+      "dimension": "TF",
+      "questionText": "你一般如何处理跟亲近的人之间的矛盾？",
+      "options": [
+        {
+          "label": "先冷静想清楚问题所在，再找时机沟通",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q73A"
+        },
+        {
+          "label": "希望对方来哄我，或者冷战后自然就好了",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q73B"
+        },
+        {
+          "id": "Q73F",
+          "label": "先定个标准，不符合标准的一票否决",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q73C",
+          "label": "跟着心走，感觉不对的事再合理也别选",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q74",
+      "dimension": "JP",
+      "questionText": "你对「同时做多件事」的态度是？",
+      "options": [
+        {
+          "label": "习惯一次只做一件事，做完再做下一件",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q74A"
+        },
+        {
+          "label": "喜欢多线程并行，但经常做着A又跑去做了B",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q74B"
+        },
+        {
+          "id": "Q74E",
+          "label": "设五个闹钟提醒自己，确保万无一失",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q74G",
+          "label": "让朋友帮我决定，我的脑子负责享受就行",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q75",
+      "dimension": "CM",
+      "questionText": "一天之内你的情绪波动幅度通常是？",
+      "options": [
+        {
+          "label": "波动挺大的，可能因为一件小事从开心到低落",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q75A"
+        },
+        {
+          "label": "比较平稳，没有大起大落",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q75B"
+        },
+        {
+          "id": "Q75C",
+          "label": "深呼吸十次，告诉自己「没什么大不了的」",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q75F",
+          "label": "需要一个拥抱，但不好意思开口要",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q76",
+      "dimension": "EI",
+      "questionText": "你收到一条好消息后最想做的是？",
+      "options": [
+        {
+          "label": "马上找人分享，说出来才过瘾",
+          "scoreSide": "E",
+          "scoreValue": 1,
+          "id": "Q76A"
+        },
+        {
+          "label": "自己心里偷着乐，可能发条仅自己可见的朋友圈",
+          "scoreSide": "I",
+          "scoreValue": 1,
+          "id": "Q76B"
+        },
+        {
+          "id": "Q76G",
+          "label": "主动和陌生人搭话，万一聊出宝藏朋友呢",
+          "scoreSide": "E",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q76E",
+          "label": "给自己点个香薰泡杯茶，放空到地老天荒",
+          "scoreSide": "I",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q77",
+      "dimension": "SN",
+      "questionText": "你在穿搭/家居风格上更倾向于？",
+      "options": [
+        {
+          "label": "经典百搭、实用舒适、不会出错的款式",
+          "scoreSide": "S",
+          "scoreValue": 1,
+          "id": "Q77A"
+        },
+        {
+          "label": "独特个性、小众设计、有自己的一套审美哲学",
+          "scoreSide": "N",
+          "scoreValue": 1,
+          "id": "Q77B"
+        },
+        {
+          "id": "Q77F",
+          "label": "问问干过这事的人，真实体验比什么都重要",
+          "scoreSide": "S",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q77C",
+          "label": "闭上眼睛随便选一个，宇宙会给我答案",
+          "scoreSide": "N",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q78",
+      "dimension": "TF",
+      "questionText": "对于「AI取代人类工作」这个话题，你更关注的是？",
+      "options": [
+        {
+          "label": "哪些行业会先被取代、我该怎么转型、具体影响分析",
+          "scoreSide": "T",
+          "scoreValue": 1,
+          "id": "Q78A"
+        },
+        {
+          "label": "人类的情感创造力是AI无法替代的、科技应该温暖一点",
+          "scoreSide": "F",
+          "scoreValue": 1,
+          "id": "Q78B"
+        },
+        {
+          "id": "Q78E",
+          "label": "换位思考：如果是我朋友遇到这事我会怎么建议",
+          "scoreSide": "T",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q78G",
+          "label": "问三个最信任的人，然后综合一下他们的意见",
+          "scoreSide": "F",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q79",
+      "dimension": "JP",
+      "questionText": "你更满意以下哪种自己？",
+      "options": [
+        {
+          "label": "自律高效、执行力强、说到做到",
+          "scoreSide": "J",
+          "scoreValue": 1,
+          "id": "Q79A"
+        },
+        {
+          "label": "灵活变通、适应力强、心态很好",
+          "scoreSide": "P",
+          "scoreValue": 1,
+          "id": "Q79B"
+        },
+        {
+          "id": "Q79C",
+          "label": "做个甘特图，把任务拆解到每天每小时",
+          "scoreSide": "J",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q79F",
+          "label": "看心情，天气好就出发，下雨就躺平",
+          "scoreSide": "P",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "Q80",
+      "dimension": "CM",
+      "questionText": "如果用一个词形容你跟情绪的关系，你会选？",
+      "options": [
+        {
+          "label": "共生——我接受我的敏感，它是我的一部分",
+          "scoreSide": "M",
+          "scoreValue": 1,
+          "id": "Q80A"
+        },
+        {
+          "label": "掌控——我不让情绪左右我的行为和判断",
+          "scoreSide": "C",
+          "scoreValue": 1,
+          "id": "Q80B"
+        },
+        {
+          "id": "Q80G",
+          "label": "告诉自己：我已经尽力了，剩下的交给时间",
+          "scoreSide": "M",
+          "scoreValue": 1
+        },
+        {
+          "id": "Q80E",
+          "label": "情绪反扑，半夜两点还在反复回想那句话",
+          "scoreSide": "C",
+          "scoreValue": 1
+        }
+      ]
+    }
+  ]
+}

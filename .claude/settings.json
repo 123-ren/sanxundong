@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(node -e \"const fs = require\\('fs'\\); const c = fs.readFileSync\\('d:/workspace/mbti/tailwind.config.js', 'utf8'\\); const lines = c.split\\('\\\\n'\\); for\\(let i=71;i<81;i++\\) console.log\\(i+1, JSON.stringify\\(lines[i]\\)\\);\")",
+      "Bash(node -e \"const fs = require\\('fs'\\); const c = fs.readFileSync\\('d:/workspace/mbti/tailwind.config.js', 'utf8'\\); const lines = c.split\\('\\\\n'\\); for\\(let i=79;i<96;i++\\) console.log\\(i+1, JSON.stringify\\(lines[i]\\)\\);\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(node -e \"const fs=require\\('fs'\\);const c=fs.readFileSync\\('d:/workspace/mbti/src/views/Index.vue','utf8'\\);console.log\\(c.slice\\(-200\\)\\);\")",
+      "Bash(node -e \"const fs=require\\('fs'\\);const c=fs.readFileSync\\('d:/workspace/mbti/src/views/Index.vue','utf8'\\);const idx=c.lastIndexOf\\('<style'\\);console.log\\(c.substring\\(idx, idx+500\\)\\);\")"
+    ]
+  }
+}
